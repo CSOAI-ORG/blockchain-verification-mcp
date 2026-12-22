@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "blockchain-verification-mcp"
-version = "1.0.9"
+version = "1.0.10"
 readme = "README.md"
 description = "MCP server for blockchain verification. Features mint certificate, verify certificate, audit trail. From MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,6 +25,7 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+blockchain-verification-mcp = "server:main"
 blockchain_verification_mcp = "server:main"
 
 [tool.pytest.ini_options]
