@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from collections import defaultdict
 from mcp.server.fastmcp import FastMCP
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 mcp = FastMCP("blockchain-verification", instructions="MEOK AI Labs — Immutable audit trails and certificate verification with SHA-256 hash chains.")
 
