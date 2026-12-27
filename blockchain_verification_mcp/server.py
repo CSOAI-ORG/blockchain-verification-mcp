@@ -73,7 +73,7 @@ _METER_URL = "https://proofof.ai/verify"
 
 @mcp.tool()
 def mint_certificate(organization: str, framework: str, scope: str,
-                     auditor: str = "", valid_years: int = 0, api_key: str = "") -> str:
+                     auditor: str = "", valid_years: int = 0, api_key: str = "") -> dict:
     """Mint a blockchain-backed compliance certificate with SHA-256 hash chain, merkle root, and metadata.
 
     Behavior:
@@ -167,7 +167,7 @@ def mint_certificate(organization: str, framework: str, scope: str,
 
 
 @mcp.tool()
-def verify_certificate(certificate_id: str, api_key: str = "") -> str:
+def verify_certificate(certificate_id: str, api_key: str = "") -> dict:
     """Verify a certificate's authenticity by checking hash chain integrity, revocation status, and expiry.
 
     Behavior:
@@ -245,7 +245,7 @@ def verify_certificate(certificate_id: str, api_key: str = "") -> str:
 
 
 @mcp.tool()
-def audit_trail(organization: str, framework: str = "", api_key: str = "") -> str:
+def audit_trail(organization: str, framework: str = "", api_key: str = "") -> dict:
     """Get the full audit trail for an organization, optionally filtered by framework, with timeline and stats.
 
     Behavior:
@@ -323,7 +323,7 @@ def audit_trail(organization: str, framework: str = "", api_key: str = "") -> st
 
 
 @mcp.tool()
-def integrity_check(deep_scan: bool = False, api_key: str = "") -> str:
+def integrity_check(deep_scan: bool = False, api_key: str = "") -> dict:
     """Run full integrity check on the certificate ledger — validates hash chain, content hashes, and merkle tree.
 
     Behavior:
